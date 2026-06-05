@@ -1,0 +1,9 @@
+[project]
+name = "grill-me-sudoku"
+version = "0.1.0"
+description = "A feature-rich Sudoku game built with pygame-ce"
+requires-python = ">=3.13"
+dependencies = [
+    "pygame-ce>=2.5.7",
+    "pyinstaller>=6.20.0",
+]
